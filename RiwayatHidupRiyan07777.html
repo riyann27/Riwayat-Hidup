@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+    <style>
+        /* Reset & General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f9;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header */
+        header {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+        }
+
+        /* Section Styles */
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        /* Info & List */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .item {
+            margin-bottom: 15px;
+        }
+
+        .item h3 {
+            font-size: 1.2rem;
+            color: #34495e;
+        }
+
+        .item span {
+            font-size: 0.9rem;
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        ul li {
+            background: #ecf0f1;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid #bdc3c7;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Muhammad Riyan Andriansyah</h1>
+            <p>Full-stack Developer | Teknik Listrik | Android Developer</p>
+        </header>
+
+        <section id="kontak">
+            <h2>Kontak</h2>
+            <div class="info-grid">
+                <p><strong>Email:</strong> riyanandriansyah20@gmail.com</p>
+                <p><strong>Telepon:</strong> +62 851 5940 0775</p>
+                <p><strong>Lokasi:</strong> Kedung Baruk GG V Surabaya, Indonesia</p>
+
+            </div>
+        </section>
+
+        <section id="pendidikan">
+            <h2>Pendidikan</h2>
+            <div class="item">
+                <h3>INSTITUT TEKNOLOGI ADHI TAMA SURABAYA</h3>
+                <span>2024 - Sekarang</span>
+                <p>Jurusan Teknik Informatika</p>
+            </div>
+            <div class="item">
+                <h3>SMKN 3 SURABAYA</h3>
+                <span>2021 - 2024</span>
+                <p>Teknik Instalasi Tenaga Listrik</p>
+            </div>
+            <div class="item">
+                <h3>SMP 17 SURABAYA</h3>
+                <span>2018-2021</span>
+                <!-- <p>Teknik Instalasi Tenaga Listrik</p> -->
+            </div>
+        </section>
+
+        <section id="pengalaman">
+            <h2>Pengalaman Magang</h2>
+            <div class="item">
+                <h3>Enginering - PT ALAM DIAN RAYA</h3>
+                <span>Desember 2022 - April 2023</span>
+                <p>Bertanggung jawab dalam pemeliharaan sistem kelistrikan dan instalasi perangkat teknis secara
+                    berkala.</p>
+                <p>Mendapatkan pengalam mengelas, gerindra, prosedur mengambil barang digudang, mengecat dan lain lain</p>    
+                <p>Membatu pelumasan,Perbaikan, dan perawatan mesin industri</p>
+                <p>Mampu berkerja sama dalam tim dan berkerja dibawah tekanan</p>
+            </div>
+            <h2>Pengalaman Organisasi</h2>
+                <div class="item">
+                <h3>Anggota - Kelas Industri</h3>
+                    <!-- <span>Desember 2022 - April 2023</span> -->
+                    <p>Mendapatkan pengalaman mengoprasikan gerindra, mesin potong,dan bor</p>
+                    <p>Membatu mengintalasi panel PHB</p>
+                    <p>Membatu mengintalasi SCADA SYSTEM</p>
+                    <p>Mampu berkerja sama dalam tim dan berkerja dibawah tekanan</p>
+            </div>
+        </section>
+
+        <section id="keahlian">
+            <h2>Keahlian</h2>
+            <ul>
+                <li>HTML & CSS</li>
+                <!-- <li>JavaScript</li> -->
+                <li>Golang</li>
+                <li>Java</li>
+                <li>C++</li>
+                <li>PHP</li>
+                <li>Instalasi Listrik</li>
+                <li>BASIC!!!</li>
+            </ul>
+        </section>
+
+
+    </div>
+
+</body>
+
+</html>
